@@ -20,7 +20,7 @@ class ShelfWidget extends StatelessWidget {
       child: Padding(
           padding: EdgeInsets.symmetric(horizontal: 10.w),
           child: ClipRRect(
-            borderRadius: BorderRadius.circular(8.r),
+            borderRadius: BorderRadius.circular(6.r),
             child: BackdropFilter(
               filter: ImageFilter.blur(sigmaX: 0.5, sigmaY: 0.5),
               child: Container(
