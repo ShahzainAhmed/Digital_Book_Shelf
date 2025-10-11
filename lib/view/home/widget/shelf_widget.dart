@@ -17,11 +17,13 @@ class ShelfWidget extends StatelessWidget {
         borderRadius: BorderRadius.circular(6.r),
         child: BackdropFilter(
           filter: ImageFilter.blur(sigmaX: 0.5, sigmaY: 0.5),
+          blendMode: BlendMode.multiply,
           child: Container(
             padding: EdgeInsets.symmetric(horizontal: 10.w),
-            height: 46.h,
+            height: 50.h,
             decoration: BoxDecoration(
-              color: color.withOpacity(0.4),
+              borderRadius: BorderRadius.circular(6.r),
+              color: color.withOpacity(0.5),
               border: Border.all(
                 color: color.withOpacity(0.5),
                 width: 1,
