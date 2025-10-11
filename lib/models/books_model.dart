@@ -4,19 +4,22 @@ List<String> designBooks = [
   AppAssets.book1,
   AppAssets.book2,
   AppAssets.book3,
+  AppAssets.book14,
+  AppAssets.book13,
 ];
 
 List<String> psychologyBooks = [
   AppAssets.book4,
   AppAssets.book5,
   AppAssets.book6,
-  AppAssets.book7,
-  AppAssets.book8,
+  // AppAssets.book7,
+  // AppAssets.book8,
 ];
 
 List<String> novelsBooks = [
+  AppAssets.book15,
   AppAssets.book9,
+  AppAssets.book12,
   AppAssets.book10,
   AppAssets.book11,
-  AppAssets.book12,
 ];

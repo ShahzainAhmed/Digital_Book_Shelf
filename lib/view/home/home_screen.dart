@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:modern_book_shelf/models/books_model.dart';
-import 'package:modern_book_shelf/resources/app_assets.dart';
 import 'package:modern_book_shelf/resources/app_colors.dart';
 import 'package:modern_book_shelf/resources/app_typography.dart';
 import 'package:modern_book_shelf/view/home/widget/books_slider.dart';
@@ -34,11 +33,12 @@ class HomeScreen extends StatelessWidget {
           CategoryWidget(title: "Design", noOfbooks: designBooks.length),
           BooksSlider(booksList: designBooks, itemCount: designBooks.length),
           SizedBox(height: 20.h),
-          CategoryWidget(title: "Psychology", noOfbooks: 3),
+          CategoryWidget(
+              title: "Psychology", noOfbooks: psychologyBooks.length),
           BooksSlider(
               booksList: psychologyBooks, itemCount: psychologyBooks.length),
           SizedBox(height: 20.h),
-          CategoryWidget(title: "Novels", noOfbooks: 8),
+          CategoryWidget(title: "Novels", noOfbooks: novelsBooks.length),
           BooksSlider(booksList: novelsBooks, itemCount: novelsBooks.length),
         ],
       ),

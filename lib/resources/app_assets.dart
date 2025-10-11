@@ -3,6 +3,8 @@ class AppAssets {
   static const book1 = 'assets/images/book1.jpg';
   static const book2 = 'assets/images/book2.jpg';
   static const book3 = 'assets/images/book3.jpg';
+  static const book13 = 'assets/images/book13.jpg';
+  static const book14 = 'assets/images/book14.jpg';
 
   // Psychology
   static const book4 = 'assets/images/book4.jpeg';
@@ -16,4 +18,5 @@ class AppAssets {
   static const book10 = 'assets/images/book10.jpg';
   static const book11 = 'assets/images/book11.jpg';
   static const book12 = 'assets/images/book12.jpg';
+  static const book15 = 'assets/images/book15.jpg';
 }

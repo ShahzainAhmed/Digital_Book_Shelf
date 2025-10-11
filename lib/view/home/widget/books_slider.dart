@@ -14,11 +14,11 @@ class BooksSlider extends StatelessWidget {
     return SizedBox(
       height: 120.h,
       child: ListView.separated(
-        padding: EdgeInsets.symmetric(horizontal: 30.w),
+        padding: EdgeInsets.symmetric(horizontal: 40.w),
         itemCount: itemCount,
         scrollDirection: Axis.horizontal,
         physics: const BouncingScrollPhysics(),
-        separatorBuilder: (context, index) => SizedBox(width: 13.w),
+        separatorBuilder: (context, index) => SizedBox(width: 15.w),
         itemBuilder: (context, index) {
           return Padding(
             padding: EdgeInsets.symmetric(vertical: 0.h),
@@ -26,7 +26,7 @@ class BooksSlider extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 Container(
-                  height: 100.h,
+                  height: 105.h,
                   width: 80.w,
                   decoration: BoxDecoration(
                     image: DecorationImage(
