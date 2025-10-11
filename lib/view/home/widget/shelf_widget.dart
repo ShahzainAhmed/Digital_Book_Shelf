@@ -30,6 +30,8 @@ class ShelfWidget extends StatelessWidget {
                 ),
               ),
             ),
+            
+            // So the screws don't become affected with the shelf's opacity
             Positioned.fill(
               child: Padding(
                 padding: EdgeInsets.symmetric(horizontal: 10.w),
