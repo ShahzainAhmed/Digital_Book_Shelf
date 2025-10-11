@@ -5,7 +5,7 @@ import 'package:modern_book_shelf/resources/app_typography.dart';
 
 class CategoryWidget extends StatelessWidget {
   final String title;
-  final String noOfbooks;
+  final int noOfbooks;
 
   const CategoryWidget({
     super.key,
@@ -16,14 +16,16 @@ class CategoryWidget extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Padding(
-      padding: EdgeInsets.symmetric(horizontal: 25.w),
+      padding: EdgeInsets.symmetric(horizontal: 30.w),
       child: Row(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
           Text(title, style: AppTypography.kMedium12),
-          Text("$noOfbooks books    <  >",
-              style: AppTypography.kMedium10
-                  .copyWith(color: AppColors.kGreyColor)),
+          Text(
+            "$noOfbooks books    <  >",
+            style:
+                AppTypography.kMedium10.copyWith(color: AppColors.kGreyColor),
+          ),
         ],
       ),
     );

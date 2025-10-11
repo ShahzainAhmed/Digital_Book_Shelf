@@ -1,4 +1,19 @@
 class AppAssets {
+  // Design
   static const book1 = 'assets/images/book1.jpg';
   static const book2 = 'assets/images/book2.jpg';
+  static const book3 = 'assets/images/book3.jpg';
+
+  // Psychology
+  static const book4 = 'assets/images/book4.jpeg';
+  static const book5 = 'assets/images/book5.jpg';
+  static const book6 = 'assets/images/book6.png';
+  static const book7 = 'assets/images/book7.jpg';
+  static const book8 = 'assets/images/book8.jpg';
+
+  // Novels
+  static const book9 = 'assets/images/book9.jpg';
+  static const book10 = 'assets/images/book10.jpg';
+  static const book11 = 'assets/images/book11.jpg';
+  static const book12 = 'assets/images/book12.jpg';
 }
