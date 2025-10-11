@@ -8,7 +8,7 @@ import 'package:get/get.dart';
 import 'package:modern_book_shelf/models/books_model.dart';
 import 'package:modern_book_shelf/resources/app_colors.dart';
 import 'package:modern_book_shelf/resources/app_typography.dart';
-import 'package:palette_generator/palette_generator.dart';
+import 'package:modern_book_shelf/view/detail/read_preview_button.dart';
 
 class DetailScreen extends StatelessWidget {
   const DetailScreen({super.key});
@@ -33,7 +33,7 @@ class DetailScreen extends StatelessWidget {
                 ),
                 child: ClipRRect(
                   child: BackdropFilter(
-                    filter: ImageFilter.blur(sigmaX: 40, sigmaY: 40),
+                    filter: ImageFilter.blur(sigmaX: 30, sigmaY: 30),
                     child: Container(
                       color: Colors.black.withOpacity(0.2),
                     ),
@@ -122,12 +122,12 @@ class DetailScreen extends StatelessWidget {
                   bookData.description,
                   style: AppTypography.kLight12,
                 ),
-                SizedBox(height: 10.h),
               ],
             ),
           ),
         ],
       ),
+      bottomSheet: ReadPreviewButton(color: AppColors.kBlackColor),
     );
   }
 }
