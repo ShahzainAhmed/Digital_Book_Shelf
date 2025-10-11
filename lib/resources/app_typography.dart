@@ -91,9 +91,9 @@ class AppTypography {
   static TextStyle get kMedium30 =>
       GoogleFonts.poppins(fontSize: 30.sp, fontWeight: FontWeight.w500);
 
-  static TextStyle get kMedium50 => TextStyle(
+  static TextStyle get kMedium54 => TextStyle(
         fontFamily: 'TimesNewRoman',
-        fontSize: 50.sp,
+        fontSize: 54.sp,
         fontWeight: FontWeight.normal,
       );
 

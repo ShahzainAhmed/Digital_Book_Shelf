@@ -1,6 +1,6 @@
 import 'package:modern_book_shelf/resources/app_assets.dart';
 
-List<String> designBooks = [
+List<String> design = [
   AppAssets.book1,
   AppAssets.book2,
   AppAssets.book3,
@@ -8,7 +8,7 @@ List<String> designBooks = [
   AppAssets.book13,
 ];
 
-List<String> psychologyBooks = [
+List<String> psychBooks = [
   AppAssets.book4,
   AppAssets.book5,
   AppAssets.book6,
@@ -16,7 +16,7 @@ List<String> psychologyBooks = [
   // AppAssets.book8,
 ];
 
-List<String> novelsBooks = [
+List<String> novels = [
   AppAssets.book15,
   AppAssets.book9,
   AppAssets.book12,
