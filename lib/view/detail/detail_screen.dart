@@ -123,12 +123,12 @@ class DetailScreen extends StatelessWidget {
                   bookData.description,
                   style: AppTypography.kLight12,
                 ),
-                SizedBox(height: 30.h),
+                SizedBox(height: 20.h),
                 Center(
                   child: Text("${bookData.rating.toString()} Stars",
                       style: AppTypography.kMedium12),
                 ),
-                SizedBox(height: 5.w),
+                SizedBox(height: 6.h),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: List.generate(
@@ -160,7 +160,6 @@ class DetailScreen extends StatelessWidget {
                     },
                   ),
                 ),
-                SizedBox(width: 10.w),
               ],
             ),
           ),
