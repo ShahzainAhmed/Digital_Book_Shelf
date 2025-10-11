@@ -1,4 +1,8 @@
 class AppAssets {
+  
+  // Logo
+  static const appLogo = 'assets/images/app_logo.png';
+
   // Shelf
   static const shelfScrew = 'assets/images/shelf_screw.png';
 
