@@ -19,21 +19,10 @@ class HomeScreen extends StatelessWidget {
       body: Stack(
         children: [
           Column(
-            mainAxisAlignment: MainAxisAlignment.start,
             children: [
               SizedBox(height: 70.h),
-              Center(
-                child: Text(
-                  "My Favourite",
-                  style: AppTypography.kMedium12
-                      .copyWith(color: AppColors.kBlackColor, letterSpacing: 0),
-                ),
-              ),
-              Text(
-                "BOOKS",
-                style: AppTypography.kMedium54
-                    .copyWith(color: AppColors.kBlackColor, height: 0.9),
-              ),
+              Text("My Favourite", style: AppTypography.kMedium12),
+              Text("BOOKS", style: AppTypography.kMedium54),
               SizedBox(height: 30.h),
               CategoryWidget(title: "Design", noOfbooks: design.length),
               SizedBox(height: 4.h),
