@@ -68,7 +68,7 @@ class HomeScreen extends StatelessWidget {
                 end: Alignment.center,
                 colors: [
                   AppColors.kBackgroundColor.withOpacity(0.0),
-                  AppColors.kBackgroundColor,
+                  AppColors.kBackgroundColor.withOpacity(0.8),
                 ],
               ),
             ),
