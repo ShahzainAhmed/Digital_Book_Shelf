@@ -15,32 +15,38 @@ class ShelfWidget extends StatelessWidget {
       padding: EdgeInsets.symmetric(horizontal: 10.w),
       child: ClipRRect(
         borderRadius: BorderRadius.circular(6.r),
-        child: BackdropFilter(
-          filter: ImageFilter.blur(sigmaX: 0.5, sigmaY: 0.5),
-          blendMode: BlendMode.multiply,
-          child: Container(
-            padding: EdgeInsets.symmetric(horizontal: 10.w),
-            height: 50.h,
-            decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(6.r),
-              color: color.withOpacity(0.5),
-              border: Border.all(
-                color: color.withOpacity(0.5),
-                width: 1,
-              ),
-            ),
-            child: Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              children: List.generate(
-                2,
-                (index) => Image.asset(
-                  AppAssets.shelfScrew,
-                  height: 10.h,
-                  fit: BoxFit.cover,
+        child: Stack(
+          children: [
+            BackdropFilter(
+              filter: ImageFilter.blur(sigmaX: 0.5, sigmaY: 0.5),
+              blendMode: BlendMode.multiply,
+              child: Container(
+                padding: EdgeInsets.symmetric(horizontal: 10.w),
+                height: 50.h,
+                decoration: BoxDecoration(
+                  borderRadius: BorderRadius.circular(6.r),
+                  color: color.withOpacity(0.5),
+                  border: Border.all(color: color.withOpacity(0.5), width: 1),
                 ),
               ),
             ),
-          ),
+            Positioned.fill(
+              child: Padding(
+                padding: EdgeInsets.symmetric(horizontal: 10.w),
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  children: List.generate(
+                    2,
+                    (index) => Image.asset(
+                      AppAssets.shelfScrew,
+                      height: 10.h,
+                      fit: BoxFit.cover,
+                    ),
+                  ),
+                ),
+              ),
+            )
+          ],
         ),
       ),
     );

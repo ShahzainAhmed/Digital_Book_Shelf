@@ -23,3 +23,11 @@ List<String> novels = [
   AppAssets.book10,
   AppAssets.book11,
 ];
+
+List<String> mystery = [
+  AppAssets.book16,
+  AppAssets.book17,
+  AppAssets.book18,
+  AppAssets.book19,
+  AppAssets.book20,
+];

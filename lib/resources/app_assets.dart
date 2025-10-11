@@ -1,5 +1,4 @@
 class AppAssets {
-  
   // Logo
   static const appLogo = 'assets/images/app_logo.png';
 
@@ -26,4 +25,11 @@ class AppAssets {
   static const book11 = 'assets/images/book11.jpg';
   static const book12 = 'assets/images/book12.jpg';
   static const book15 = 'assets/images/book15.jpg';
+
+  // Mystery
+  static const book16 = 'assets/images/book16.jpg';
+  static const book17 = 'assets/images/book17.jpg';
+  static const book18 = 'assets/images/book18.jpg';
+  static const book19 = 'assets/images/book19.jpg';
+  static const book20 = 'assets/images/book20.jpg';
 }
