@@ -1,6 +1,9 @@
+import 'package:animate_do/animate_do.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:get/get.dart';
 import 'package:modern_book_shelf/resources/app_colors.dart';
+import 'package:modern_book_shelf/routes/app_routes.dart';
 import 'package:modern_book_shelf/view/home/widget/shelf_widget.dart';
 
 class BooksSlider extends StatelessWidget {
@@ -33,21 +36,33 @@ class BooksSlider extends StatelessWidget {
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    Container(
-                      height: 105.h,
-                      width: 80.w,
-                      decoration: BoxDecoration(
-                        image: DecorationImage(
-                          image: AssetImage(booksList[index]),
-                          fit: BoxFit.cover,
-                        ),
-                        boxShadow: [
-                          BoxShadow(
-                            color: AppColors.kBlackColor.withAlpha(76),
-                            blurRadius: 2.r,
-                            offset: Offset(4, -3),
+                    GestureDetector(
+                      onTap: () => Get.toNamed(
+                        AppRoutes.detailScreen,
+                        arguments: booksList[index],
+                      ),
+                      child: Hero(
+                        tag: booksList[index].image,
+                        child: SlideInRight(
+                          duration: Duration(milliseconds: 800 + (index * 100)),
+                          child: Container(
+                            height: 105.h,
+                            width: 80.w,
+                            decoration: BoxDecoration(
+                              image: DecorationImage(
+                                image: AssetImage(booksList[index].image),
+                                fit: BoxFit.cover,
+                              ),
+                              boxShadow: [
+                                BoxShadow(
+                                  color: AppColors.kBlackColor.withAlpha(76),
+                                  blurRadius: 2.r,
+                                  offset: Offset(4, -3),
+                                ),
+                              ],
+                            ),
                           ),
-                        ],
+                        ),
                       ),
                     ),
                   ],

@@ -17,7 +17,6 @@ class HomeScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.kBackgroundColor,
       body: SingleChildScrollView(
         child: Column(
           children: [
@@ -32,10 +31,10 @@ class HomeScreen extends StatelessWidget {
               shelfColor: AppColors.kOrangeColor,
             ),
             SizedBox(height: 20.h),
-            CategoryWidget(title: "Psychology", noOfbooks: psychBooks.length),
+            CategoryWidget(title: "Psychology", noOfbooks: psychology.length),
             BooksSlider(
-              booksList: psychBooks,
-              itemCount: psychBooks.length,
+              booksList: psychology,
+              itemCount: psychology.length,
               shelfColor: AppColors.kBlueColor,
             ),
             SizedBox(height: 20.h),
