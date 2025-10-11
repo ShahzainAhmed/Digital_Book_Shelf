@@ -9,7 +9,7 @@ import 'package:modern_book_shelf/models/books_model.dart';
 import 'package:modern_book_shelf/resources/app_colors.dart';
 import 'package:modern_book_shelf/resources/app_typography.dart';
 import 'package:modern_book_shelf/view/home/widget/books_slider.dart';
-import 'package:modern_book_shelf/view/home/widget/bottom_sheet_button.dart';
+import 'package:modern_book_shelf/widgets/bottom_sheet_button.dart';
 import 'package:modern_book_shelf/view/home/widget/category_widget.dart';
 
 class HomeScreen extends StatelessWidget {
@@ -56,7 +56,7 @@ class HomeScreen extends StatelessWidget {
           ],
         ),
       ),
-      bottomSheet: BottomSheetButton(),
+      bottomSheet: BottomSheetButton(title: "View Books", width: 150),
     );
   }
 }

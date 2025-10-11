@@ -8,6 +8,7 @@ import 'package:get/get.dart';
 import 'package:modern_book_shelf/models/books_model.dart';
 import 'package:modern_book_shelf/resources/app_colors.dart';
 import 'package:modern_book_shelf/resources/app_typography.dart';
+import 'package:modern_book_shelf/routes/app_routes.dart';
 import 'package:modern_book_shelf/view/detail/read_preview_button.dart';
 
 class DetailScreen extends StatelessWidget {
@@ -33,7 +34,7 @@ class DetailScreen extends StatelessWidget {
                 ),
                 child: ClipRRect(
                   child: BackdropFilter(
-                    filter: ImageFilter.blur(sigmaX: 30, sigmaY: 30),
+                    filter: ImageFilter.blur(sigmaX: 20, sigmaY: 20),
                     child: Container(
                       color: Colors.black.withOpacity(0.2),
                     ),
@@ -63,7 +64,7 @@ class DetailScreen extends StatelessWidget {
               ),
               Positioned(
                 top: 50.h,
-                left: 20.w,
+                left: 10.w,
                 child: IconButton(
                   onPressed: () => Get.back(),
                   icon: Icon(
@@ -93,10 +94,10 @@ class DetailScreen extends StatelessWidget {
                       padding:
                           EdgeInsets.symmetric(horizontal: 10.w, vertical: 4.h),
                       decoration: BoxDecoration(
-                        color: AppColors.kOrangeColor.withOpacity(0.2),
+                        color: bookData.genreColor.withOpacity(0.2),
                         borderRadius: BorderRadius.circular(4.r),
                         border:
-                            Border.all(color: AppColors.kOrangeColor, width: 1),
+                            Border.all(color: bookData.genreColor, width: 1),
                       ),
                       child: Text(
                         bookData.genre,
@@ -122,12 +123,56 @@ class DetailScreen extends StatelessWidget {
                   bookData.description,
                   style: AppTypography.kLight12,
                 ),
+                SizedBox(height: 30.h),
+                Center(
+                  child: Text("${bookData.rating.toString()} Stars",
+                      style: AppTypography.kMedium12),
+                ),
+                SizedBox(height: 5.w),
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: List.generate(
+                    5,
+                    (index) {
+                      if (index < bookData.rating.floor()) {
+                        // Full star
+                        return Icon(
+                          Icons.star,
+                          color: AppColors.kOrangeColor,
+                          size: 20.r,
+                        );
+                      } else if (index == bookData.rating.floor() &&
+                          bookData.rating % 1 >= 0.5) {
+                        // Half star (if the decimal part is >= 0.5)
+                        return Icon(
+                          Icons.star_half,
+                          color: AppColors.kOrangeColor,
+                          size: 20.r,
+                        );
+                      } else {
+                        // Empty star
+                        return Icon(
+                          Icons.star_border,
+                          color: AppColors.kOrangeColor,
+                          size: 20.r,
+                        );
+                      }
+                    },
+                  ),
+                ),
+                SizedBox(width: 10.w),
               ],
             ),
           ),
         ],
       ),
-      bottomSheet: ReadPreviewButton(color: AppColors.kBlackColor),
+      bottomSheet: ReadPreviewButton(
+        onTap: () {
+          Get.toNamed(AppRoutes.previewScreen, arguments: bookData);
+        },
+        color: bookData.genreColor,
+        borderColor: bookData.genreColor,
+      ),
     );
   }
 }

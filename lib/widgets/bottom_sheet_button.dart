@@ -1,3 +1,5 @@
+// ignore_for_file: deprecated_member_use
+
 import 'dart:ui';
 
 import 'package:flutter/material.dart';
@@ -7,7 +9,9 @@ import 'package:modern_book_shelf/resources/app_colors.dart';
 import 'package:modern_book_shelf/resources/app_typography.dart';
 
 class BottomSheetButton extends StatelessWidget {
-  const BottomSheetButton({super.key});
+  final double? width;
+  final String title;
+  const BottomSheetButton({super.key, required this.title, this.width});
 
   @override
   Widget build(BuildContext context) {
@@ -28,16 +32,19 @@ class BottomSheetButton extends StatelessWidget {
             ),
           ),
           child: Center(
-            child: ElevatedButton(
-              style: ElevatedButton.styleFrom(
-                backgroundColor: AppColors.kBlackColor,
-                fixedSize: Size(150.w, 45.h), // now respected
-              ),
-              onPressed: () {},
-              child: Text(
-                "Add Books",
-                style: AppTypography.kBold12
-                    .copyWith(color: AppColors.kWhiteColor),
+            child: Padding(
+              padding: EdgeInsets.symmetric(horizontal: 20.w),
+              child: ElevatedButton(
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: AppColors.kBlackColor,
+                  fixedSize: Size(width ?? Get.width, 45.h),
+                ),
+                onPressed: () {},
+                child: Text(
+                  title,
+                  style: AppTypography.kBold12
+                      .copyWith(color: AppColors.kWhiteColor),
+                ),
               ),
             ),
           ),
