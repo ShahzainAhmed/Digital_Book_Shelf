@@ -46,7 +46,7 @@ class HomeScreen extends StatelessWidget {
               shelfColor: AppColors.kGreenColor,
             ),
             SizedBox(height: 20.h),
-            CategoryWidget(title: "Mystery", noOfbooks: novels.length),
+            CategoryWidget(title: "Mystery", noOfbooks: mystery.length),
             BooksSlider(
               booksList: mystery,
               itemCount: mystery.length,
