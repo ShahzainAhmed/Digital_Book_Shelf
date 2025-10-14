@@ -1,10 +1,8 @@
 // ignore_for_file: deprecated_member_use
 
-import 'dart:ui';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:get/get.dart';
 import 'package:modern_book_shelf/models/books_model.dart';
 import 'package:modern_book_shelf/resources/app_colors.dart';
 import 'package:modern_book_shelf/resources/app_typography.dart';

@@ -2,6 +2,7 @@
 
 import 'dart:ui';
 
+import 'package:bounce/bounce.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
@@ -18,6 +19,7 @@ class DetailScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final BookModel bookData = Get.arguments as BookModel;
     return Scaffold(
+      backgroundColor: AppColors.kBackgroundColor,
       body: Column(
         children: [
           Stack(
@@ -43,21 +45,23 @@ class DetailScreen extends StatelessWidget {
               ),
               Hero(
                 tag: bookData.image,
-                child: Container(
-                  height: 300,
-                  width: 200,
-                  decoration: BoxDecoration(
-                    boxShadow: [
-                      BoxShadow(
-                        color: AppColors.kBlackColor.withOpacity(0.5),
-                        spreadRadius: 2,
-                        blurRadius: 12,
-                        offset: Offset(0, 6),
+                child: Bounce(
+                  child: Container(
+                    height: 300,
+                    width: 200,
+                    decoration: BoxDecoration(
+                      boxShadow: [
+                        BoxShadow(
+                          color: AppColors.kBlackColor.withOpacity(0.5),
+                          spreadRadius: 2,
+                          blurRadius: 12,
+                          offset: Offset(0, 6),
+                        ),
+                      ],
+                      image: DecorationImage(
+                        image: AssetImage(bookData.image),
+                        fit: BoxFit.cover,
                       ),
-                    ],
-                    image: DecorationImage(
-                      image: AssetImage(bookData.image),
-                      fit: BoxFit.cover,
                     ),
                   ),
                 ),
@@ -69,7 +73,7 @@ class DetailScreen extends StatelessWidget {
                   onPressed: () => Get.back(),
                   icon: Icon(
                     Icons.arrow_back_ios_new,
-                    color: AppColors.kWhiteColor,
+                    color: AppColors.kBackgroundColor,
                   ),
                 ),
               ),
@@ -112,7 +116,41 @@ class DetailScreen extends StatelessWidget {
                   style: AppTypography.kMedium12
                       .copyWith(color: AppColors.kGreyColor),
                 ),
-                SizedBox(height: 20.h),
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.end,
+                  children: [
+                    Text("${bookData.rating.toString()} ",
+                        style: AppTypography.kMedium12),
+                    Row(
+                      children: List.generate(
+                        5,
+                        (index) {
+                          if (index < bookData.rating.floor()) {
+                            return Icon(
+                              Icons.star,
+                              color: AppColors.kOrangeColor,
+                              size: 20.r,
+                            );
+                          } else if (index == bookData.rating.floor() &&
+                              bookData.rating % 1 >= 0.5) {
+                            return Icon(
+                              Icons.star_half,
+                              color: AppColors.kOrangeColor,
+                              size: 20.r,
+                            );
+                          } else {
+                            // Empty star
+                            return Icon(
+                              Icons.star_border,
+                              color: AppColors.kOrangeColor,
+                              size: 20.r,
+                            );
+                          }
+                        },
+                      ),
+                    ),
+                  ],
+                ),
                 Text(
                   "Synopsis",
                   style: AppTypography.kBold14
@@ -122,43 +160,6 @@ class DetailScreen extends StatelessWidget {
                 Text(
                   bookData.description,
                   style: AppTypography.kLight12,
-                ),
-                SizedBox(height: 20.h),
-                Center(
-                  child: Text("${bookData.rating.toString()} Stars",
-                      style: AppTypography.kMedium12),
-                ),
-                SizedBox(height: 6.h),
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: List.generate(
-                    5,
-                    (index) {
-                      if (index < bookData.rating.floor()) {
-                        // Full star
-                        return Icon(
-                          Icons.star,
-                          color: AppColors.kOrangeColor,
-                          size: 20.r,
-                        );
-                      } else if (index == bookData.rating.floor() &&
-                          bookData.rating % 1 >= 0.5) {
-                        // Half star (if the decimal part is >= 0.5)
-                        return Icon(
-                          Icons.star_half,
-                          color: AppColors.kOrangeColor,
-                          size: 20.r,
-                        );
-                      } else {
-                        // Empty star
-                        return Icon(
-                          Icons.star_border,
-                          color: AppColors.kOrangeColor,
-                          size: 20.r,
-                        );
-                      }
-                    },
-                  ),
                 ),
               ],
             ),

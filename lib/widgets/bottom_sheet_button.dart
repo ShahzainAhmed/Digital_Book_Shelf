@@ -51,7 +51,7 @@ class BottomSheetButton extends StatelessWidget {
                   child: Text(
                     title,
                     style: AppTypography.kBold12
-                        .copyWith(color: AppColors.kWhiteColor),
+                        .copyWith(color: AppColors.kBackgroundColor),
                   ),
                 ),
               ],

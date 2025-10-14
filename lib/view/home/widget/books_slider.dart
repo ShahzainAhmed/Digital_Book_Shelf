@@ -1,4 +1,6 @@
+// import 'package:animate_do/animate_do.dart';
 import 'package:animate_do/animate_do.dart';
+import 'package:bounce/bounce.dart' as bounce;
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
@@ -36,15 +38,17 @@ class BooksSlider extends StatelessWidget {
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    GestureDetector(
-                      onTap: () => Get.toNamed(
-                        AppRoutes.detailScreen,
-                        arguments: booksList[index],
-                      ),
-                      child: Hero(
-                        tag: booksList[index].image,
-                        child: SlideInRight(
-                          duration: Duration(milliseconds: 800 + (index * 100)),
+                    Hero(
+                      tag: booksList[index].image,
+                      child: SlideInRight(
+                        duration: Duration(milliseconds: 800 + (index * 100)),
+                        child: bounce.Bounce(
+                          onTap: () {
+                            Get.toNamed(
+                              AppRoutes.detailScreen,
+                              arguments: booksList[index],
+                            );
+                          },
                           child: Container(
                             height: 105.h,
                             width: 80.w,

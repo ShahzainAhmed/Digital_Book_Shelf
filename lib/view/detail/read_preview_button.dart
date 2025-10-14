@@ -38,8 +38,8 @@ class ReadPreviewButton extends StatelessWidget {
             child: Center(
                 child: Text(
               "Read Preview",
-              style:
-                  AppTypography.kBold14.copyWith(color: AppColors.kWhiteColor),
+              style: AppTypography.kBold14
+                  .copyWith(color: AppColors.kBackgroundColor),
             )),
           ),
         ),
