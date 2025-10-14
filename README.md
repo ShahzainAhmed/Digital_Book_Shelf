@@ -32,9 +32,9 @@ lib/
 
 Here are some screenshots of the application:
 
-| Home Screen                                          | Detail Screen                            | Preview Screen                                         | Splash Screen
+| Splash Screen                                          | Home Screen                            | Detail Screen                                         | Preview Screen
 | -------------------------------------------------- | ---------------------------------------------- | -------------------------------------------- | --------------------------------------------
-| <img src="Screenshots/home.png" width="200"> | <img src="Screenshots/detail.png" width="200"> | <img src="Screenshots/preview.png" width="200"> | <img src="Screenshots/splash.png" width="200">
+| <img src="Screenshots/splash.png" width="200"> | <img src="Screenshots/home.png" width="200"> | <img src="Screenshots/detail.png" width="200"> | <img src="Screenshots/preview.png" width="200">
 
 ### Preview:
 <div align="center">
