@@ -68,7 +68,8 @@ class PreviewScreen extends StatelessWidget {
           ),
         ),
       ),
-      bottomSheet: BottomSheetButton(title: "Buy full book to continue"),
+      bottomSheet: BottomSheetButton(
+          title: "Purchase book to continue", isPreview: true),
     );
   }
 }
