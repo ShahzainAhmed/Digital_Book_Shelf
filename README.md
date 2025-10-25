@@ -1,9 +1,9 @@
 # Digital Book Shelf
 
-## LinkedIn Post:
+## LinkedIn Post
 https://www.linkedin.com/feed/update/urn:li:activity:7384126992108990464/
 
-## App Structure:
+## App Structure
 `tree lib/ -L 2`
 
 ```
@@ -38,7 +38,7 @@ Here are some screenshots of the application:
 | -------------------------------------------------- | ---------------------------------------------- | -------------------------------------------- | --------------------------------------------
 | <img src="Screenshots/splash.png" width="200"> | <img src="Screenshots/home.png" width="200"> | <img src="Screenshots/detail.png" width="200"> | <img src="Screenshots/preview.png" width="200">
 
-### Preview:
+## Preview
 <div align="center">
   <video src="https://github.com/user-attachments/assets/b4d287f9-edde-495b-be55-609e89b56aae" width=100/>
 <div/>
