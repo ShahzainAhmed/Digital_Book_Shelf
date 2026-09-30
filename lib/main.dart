@@ -7,11 +7,11 @@ import 'package:modern_book_shelf/routes/app_routes.dart';
 import 'resources/app_themes.dart';
 
 void main() {
-  runApp(const MyApp());
+  runApp(const DigitalBookShelf());
 }
 
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+class DigitalBookShelf extends StatelessWidget {
+  const DigitalBookShelf({super.key});
 
   @override
   Widget build(BuildContext context) {
